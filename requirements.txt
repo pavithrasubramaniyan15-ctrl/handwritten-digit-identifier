@@ -1,0 +1,13 @@
+# Handwritten Digit Recognition — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+Flask==3.0.3
+Werkzeug==3.0.3
+
+# TensorFlow CPU — comment out and install tensorflow-gpu if you have a GPU
+tensorflow-cpu==2.17.0
+
+numpy==1.26.4
+Pillow==10.4.0
+opencv-python-headless==4.10.0.84
+matplotlib==3.10.3
